@@ -37,5 +37,4 @@ Django Framework: Robust, scalable backend architecture.
 Production Secure: Integrated SMTP OTP system for secure user registration and login.
 AI-Ready: Infrastructure supports object detection (MobileNetSSD) for future habit verification via camera.
 
-Comment
-Ctrl+Alt+M
+
